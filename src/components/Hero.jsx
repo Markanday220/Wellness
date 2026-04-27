@@ -3,21 +3,19 @@ import { Leaf } from 'lucide-react';
 
 export default function Hero({ onOpenBooking }) {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden bg-[#0D2B1F] pt-28 md:pt-32 pb-16 md:pb-24">
+    <section className="relative min-h-screen flex items-center overflow-hidden bg-[#F4EFE9] pt-28 md:pt-32 pb-16 md:pb-24 text-[#102235]">
 
-      {/* ── Ambient gradient layers ── */}
+      {/* ── Premium light texture background ── */}
+      <div
+        className="absolute inset-0 z-0 bg-cover bg-center"
+        style={{ backgroundImage: "url('/images/hero-bg.svg')" }}
+      />
+      <div className="absolute inset-0 z-10 bg-gradient-to-b from-white/80 via-transparent to-[#F4EFE9]/80" />
       <div className="absolute inset-0 z-0">
-        {/* Deep radial glow center-left where figure sits */}
         <div className="absolute left-1/4 top-1/2 -translate-y-1/2 w-[700px] h-[700px]
           rounded-full bg-[#C9A84C]/10 blur-[120px]" />
-        {/* Secondary green glow */}
         <div className="absolute left-1/3 top-1/3 w-[400px] h-[400px]
-          rounded-full bg-[#2D6E50]/20 blur-[80px]" />
-        {/* Edge dark vignette */}
-        <div className="absolute inset-0 bg-gradient-to-r 
-          from-[#0D2B1F]/20 via-transparent to-[#0D2B1F]/80" />
-        <div className="absolute inset-0 bg-gradient-to-t 
-          from-[#0D2B1F] via-transparent to-[#0D2B1F]/40" />
+          rounded-full bg-[#2D6E50]/10 blur-[80px]" />
       </div>
 
       {/* ── Geometric figure image (left/center) ── */}
@@ -64,11 +62,11 @@ export default function Hero({ onOpenBooking }) {
 
           {/* Main headline */}
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light italic 
-            text-white leading-[1.1] mb-6
+            text-[#102235] leading-[1.1] mb-6
             animate-fade-up opacity-0 [animation-delay:400ms] [animation-fill-mode:forwards]">
             Vitality.<br />
             Rejuvenation.<br />
-            <span className="text-[#C9A84C] not-italic font-semibold">Longevity.</span>
+            <span className="text-[#BB8E2A] not-italic font-semibold">Longevity.</span>
           </h1>
 
           {/* Divider */}
@@ -76,7 +74,7 @@ export default function Hero({ onOpenBooking }) {
             animate-fade-up opacity-0 [animation-delay:500ms] [animation-fill-mode:forwards]" />
 
           {/* Subtext */}
-          <p className="text-white/75 text-base md:text-lg leading-relaxed mb-8 md:mb-10 max-w-md mx-auto md:ml-auto md:mr-0
+          <p className="text-[#28405A]/90 text-base md:text-lg leading-relaxed mb-8 md:mb-10 max-w-md mx-auto md:ml-auto md:mr-0
             animate-fade-up opacity-0 [animation-delay:600ms] [animation-fill-mode:forwards]">
             Wellpro Wellness provides evidence-based tools to reverse lifestyle disorders 
             ensuring Rejuvenation, Vitality, and Longevity — combining 5000 years of Ayurveda 
@@ -88,16 +86,16 @@ export default function Hero({ onOpenBooking }) {
             animate-fade-up opacity-0 [animation-delay:800ms] [animation-fill-mode:forwards]">
             <button 
               onClick={onOpenBooking}
-              className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#C9A84C] text-[#0D2B1F] 
-              font-semibold text-sm tracking-wide hover:bg-[#E8C97A] 
-              transition-all duration-300 shadow-[0_0_30px_rgba(201,168,76,0.4)]
-              hover:shadow-[0_0_50px_rgba(201,168,76,0.6)] hover:scale-105"
+              className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#102235] text-white 
+              font-semibold text-sm tracking-wide hover:bg-[#253B52] 
+              transition-all duration-300 shadow-[0_0_30px_rgba(16,34,53,0.25)]
+              hover:shadow-[0_0_50px_rgba(16,34,53,0.35)] hover:scale-105"
             >
               Book Consultation
             </button>
-            <button className="w-full sm:w-auto px-8 py-3.5 rounded-full border border-white/30 text-white 
-              font-semibold text-sm tracking-wide hover:border-[#C9A84C] hover:text-[#C9A84C] 
-              transition-all duration-300 backdrop-blur-sm">
+            <button className="w-full sm:w-auto px-8 py-3.5 rounded-full border border-[#102235]/20 text-[#102235] 
+              font-semibold text-sm tracking-wide hover:border-[#BB8E2A] hover:text-[#BB8E2A] 
+              transition-all duration-300 backdrop-blur-sm bg-white/70 shadow-sm">
               Our Protocol →
             </button>
           </div>
@@ -107,8 +105,8 @@ export default function Hero({ onOpenBooking }) {
       {/* ── Scroll indicator ── */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 
         flex flex-col items-center gap-2 opacity-60">
-        <span className="text-white/50 text-xs tracking-widest uppercase">Scroll</span>
-        <div className="w-px h-12 bg-gradient-to-b from-[#C9A84C] to-transparent 
+        <span className="text-[#102235]/75 text-xs tracking-widest uppercase">Scroll</span>
+        <div className="w-px h-12 bg-gradient-to-b from-[#102235]/70 to-transparent 
           animate-pulse" />
       </div>
 
