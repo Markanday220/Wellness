@@ -16,9 +16,9 @@ const navLinks = [
     href: '/lifestyle-disorders',
     dropdown: [
       { name: 'JOINT PAIN', href: '/joint-pain' },
-      { name: 'THYROID', href: '/lifestyle-disorders#thyroid' },
-      { name: 'DIABETES', href: '/lifestyle-disorders#diabetes' },
-      { name: 'CHOLESTEROL', href: '/lifestyle-disorders#cholesterol' },
+      { name: 'THYROID', href: '/thyroid' },
+      { name: 'DIABETES', href: '/diabetes-assist' },
+      { name: 'CHOLESTEROL', href: '/cholesterol' },
       { name: 'DEPRESSION', href: '/lifestyle-disorders#depression' },
       { name: 'ERECTILE DYSFUNCTION', href: '/lifestyle-disorders#erectile-dysfunction' },
       { name: 'IMMUNE SYSTEM', href: '/lifestyle-disorders#immune-system' },

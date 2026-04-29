@@ -13,6 +13,8 @@ import SoleusActivationPage from './pages/SoleusActivationPage';
 import WellnessProtocolPage from './pages/WellnessProtocolPage';
 import DiabetesAssistPage from './pages/DiabetesAssistPage';
 import JointPainPage from './pages/JointPainPage';
+import ThyroidPage from './pages/ThyroidPage';
+import CholesterolPage from './pages/CholesterolPage';
 
 function App() {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
@@ -26,11 +28,13 @@ function App() {
             <Route path="/" element={<HomePage onOpenBooking={() => setIsBookingOpen(true)} />} />
             <Route path="/lifestyle-disorders" element={<LifestyleDisordersPage onOpenBooking={() => setIsBookingOpen(true)} />} />
             <Route path="/joint-pain" element={<JointPainPage onOpenBooking={() => setIsBookingOpen(true)} />} />
+            <Route path="/thyroid" element={<ThyroidPage onOpenBooking={() => setIsBookingOpen(true)} />} />
             <Route path="/programs" element={<ProgramsPage onOpenBooking={() => setIsBookingOpen(true)} />} />
             <Route path="/doctors-assist" element={<DoctorsAssistPage onOpenBooking={() => setIsBookingOpen(true)} />} />
             <Route path="/soleus-activation" element={<SoleusActivationPage onOpenBooking={() => setIsBookingOpen(true)} />} />
             <Route path="/wellness-protocol" element={<WellnessProtocolPage onOpenBooking={() => setIsBookingOpen(true)} />} />
             <Route path="/diabetes-assist" element={<DiabetesAssistPage onOpenBooking={() => setIsBookingOpen(true)} />} />
+            <Route path="/cholesterol" element={<CholesterolPage onOpenBooking={() => setIsBookingOpen(true)} />} />
           </Routes>
         </main>
         <Footer />
